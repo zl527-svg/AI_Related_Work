@@ -1,0 +1,12 @@
+{
+  "student_id": 0,
+  "mean_score": 250.7,
+  "mean_days_traded": 250.0,
+  "horizon": 250,
+  "strategy_mix": {
+    "cash": 0.0,
+    "hedged": 1.0,
+    "premium": 0.0,
+    "intraday": 0.0
+  }
+}
