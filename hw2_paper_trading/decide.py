@@ -12,7 +12,7 @@ import zoneinfo
 import config
 import decisions
 import market
-import rules
+import strategies
 
 
 def opened_since(day, now):
@@ -42,7 +42,7 @@ def main():
         first = bars.dates.index(min(saved))
         account = market.simulate(bars, first, decisions.follow(saved))[0]
 
-    plan = rules.explain(bars, i, account)
+    plan = strategies.explain(bars, i, account)
     target = {t: n for t, (n, _) in plan.items()}
     for change in args.change:
         ticker, _, number = change.partition("=")

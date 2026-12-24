@@ -30,6 +30,7 @@ and tell the student.
 
 | Setting | Value | Meaning |
 |---|---|---|
+| `STRATEGY` | turtle | Which rules to use. The others are described in `HISTORY.md`. |
 | `TICKERS` | SPY, QQQ | The only two things we trade. The rest is cash. |
 | `ENTRY_DAYS` | 20 | Buy one unit when the close is above the high of the last 20 days |
 | `EXIT_DAYS` | 10 | Sell everything when the close is below the low of the last 10 days |

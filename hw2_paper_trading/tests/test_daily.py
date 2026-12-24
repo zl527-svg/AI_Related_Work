@@ -9,13 +9,15 @@ import sys
 
 import pytest
 
-from conftest import ROOT
+from conftest import FIXED, ROOT
 
 
 @pytest.fixture
 def desk(tmp_path):
     for f in ROOT.glob("*.py"):
         shutil.copy(f, tmp_path)
+    with open(tmp_path / "config.py", "a") as f:
+        f.writelines(f"\n{name} = {value!r}" for name, value in FIXED.items())
     r, day, rows = random.Random(4), datetime.date(2020, 1, 1), {"SPY": [], "QQQ": []}
     price = {"SPY": 300.0, "QQQ": 200.0}
     while len(rows["SPY"]) < 110:

@@ -58,7 +58,8 @@ in this data are just the previous close, so early results look a little too goo
 |---|---|
 | `AGENTS.md` | Instructions for your AI. This is the file you improve. |
 | `config.py` | The numbers behind the rules |
-| `rules.py` | The demo agent |
+| `rules.py` | The demo agent you start with |
+| `HISTORY.md`, `strategies.py`, `history.py` | Later strategies, what each one fixed, and how to test that |
 | `market.py` | Prices, the account, and how orders are filled |
 | `decide.py`, `settle.py`, `practice.py` | The programs you run |
 | `tests/` | Checks that all of this still works after you change it |

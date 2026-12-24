@@ -2,7 +2,7 @@
 import config
 import decisions
 import market
-import rules
+import strategies
 
 
 def hold(bars, i, account):
@@ -36,7 +36,7 @@ def main():
     print(f"{days[0]} to {days[-1]}: {len(days)} trading days, "
           f"{sum(d not in saved for d in days)} without a decision (no trade)\n")
     table(bars, first, [("You", decisions.follow(saved)),
-                        ("Agent left alone", rules.agent), ("Buy and hold", hold)])
+                        ("Agent left alone", strategies.agent()), ("Buy and hold", hold)])
 
 
 if __name__ == "__main__":

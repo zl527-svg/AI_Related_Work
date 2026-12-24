@@ -1,8 +1,8 @@
 """The demo agent does what AGENTS.md says."""
+import ast
 import random
 import re
 
-import config
 import market
 import rules
 from conftest import ROOT
@@ -74,17 +74,15 @@ def test_the_future_does_not_change_a_decision(make_bars):
 
 
 def test_instructions_match_the_settings():
+    """This one does look at your own config.py and AGENTS.md."""
     text = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
     table = dict(re.findall(r"^\| `([A-Z_]+)` \| ([^|]+?) \|", text, re.M))
-    assert len(table) == 10
+    code = ast.parse((ROOT / "config.py").read_text(encoding="utf-8"))
+    settings = {x.targets[0].id: ast.literal_eval(x.value) for x in code.body if isinstance(x, ast.Assign)}
+    assert {"STRATEGY", "TICKERS", "RISK", "STOP", "COST"} <= set(table)
     for name, written in table.items():
-        real = getattr(config, name) if name != "COST" else _cost_in_file()
+        real = settings[name]
         if isinstance(real, list):
-            assert written.split(", ") == real, name
-        else:
-            assert float(written) == real, f"{name}: AGENTS.md says {written}, config.py says {real}"
-
-
-def _cost_in_file():
-    text = (ROOT / "config.py").read_text(encoding="utf-8")
-    return float(re.search(r"^COST = ([\d.]+)", text, re.M).group(1))
+            real = ", ".join(real)
+        same = written == real if isinstance(real, str) else float(written) == real
+        assert same, f"{name}: AGENTS.md says {written}, config.py says {real}"

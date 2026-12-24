@@ -7,7 +7,7 @@
 import sys
 
 import market
-import rules
+import strategies
 from settle import hold, table
 
 
@@ -22,7 +22,7 @@ def main():
     bars = market.Bars(bars.dates[:len(keep)], cut(bars.open), cut(bars.high),
                        cut(bars.low), cut(bars.close))
     print(f"{bars.dates[first]} to {bars.dates[-1]}\n")
-    table(bars, first, [("Agent left alone", rules.agent), ("Buy and hold", hold)])
+    table(bars, first, [("Agent left alone", strategies.agent()), ("Buy and hold", hold)])
 
 
 if __name__ == "__main__":

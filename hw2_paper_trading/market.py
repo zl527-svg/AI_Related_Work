@@ -61,6 +61,7 @@ class Account:
     cash: float
     shares: dict
     buys: dict      # per ticker: (day index, price) of each buy since it was last empty
+    decisions: int = 0
 
     def value(self, prices):
         return self.cash + sum(n * prices[t] for t, n in self.shares.items())
@@ -118,6 +119,7 @@ def simulate(bars, first, decide):
             if bad:
                 notes.append((bars.dates[i], "ignored: " + "; ".join(bad)))
             else:
+                account.decisions += 1
                 trades += fill(account, target, i + 1, {t: bars.open[t][i + 1] for t in config.TICKERS})
         values.append(account.value({t: bars.close[t][i + 1] for t in config.TICKERS}))
     return account, values, trades, notes
