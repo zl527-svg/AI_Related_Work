@@ -1,4 +1,6 @@
-# Homework 1: What should you tell the agent?
+# Warm-up: What should you tell the agent?
+
+Optional, for one class.
 
 A campus cafe uses an agent to decide how many pastries to order each morning.
 The agent already works. It learned by reinforcement learning, and with the

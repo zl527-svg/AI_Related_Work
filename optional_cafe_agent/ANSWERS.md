@@ -1,4 +1,4 @@
-# Homework 1
+# Warm-up
 
 ## 1. What did you tell the agent, and why those numbers?
 

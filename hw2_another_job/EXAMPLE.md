@@ -4,17 +4,18 @@ This example is made up. Yours should come from a real person.
 
 ## Five tasks
 
-| Task | How soon do I know it is wrong? | What is not written down? | Undo? Who pays? | Can I still check it? | Verdict |
-|---|---|---|---|---|---|
-| Sort messages by urgency | Minutes, if I look at the list | "A bit cold" from Mrs. K. means the heating is off | Easy, unless it hides an emergency | Yes | Share |
-| Draft replies to tenants | At once, I read them | Who is upset already | Easy until it is sent | Yes | Hand over the draft, keep "send" |
-| Compare three repair quotes | Weeks, when the work is done | Which plumber actually shows up | Costly; the owner pays | Only if I still visit repairs | Share |
-| Decide to waive a late fee | Maybe never | Who lost a job last month | Hard to take back; affects fairness | Yes | Keep |
-| Enter a home for an emergency | At once | Local rules, who has a baby or a dog | Cannot be undone; the tenant pays | Yes | Keep |
+| Task | What has to stay true? | Limit | How would I find out, and can I stop it? | Verdict |
+|---|---|---|---|---|
+| Sort messages by urgency | People say what they mean. Mrs. K. does not: "a bit cold" means the heating is off | Never delete a message | In minutes, if I read the list | Sign |
+| Draft replies to tenants | It knows who is already upset | Never send | At once, I read them first | Sign |
+| Compare three repair quotes | The quotes cover the same work | Never accept a quote | Weeks later, when the work is done | Not yet |
+| Decide to waive a late fee | There is a rule. Today it is only in my head | | Maybe never. It would just be unfair | Not yet |
+| Enter a home in an emergency | | | Too late. It cannot be undone | Never |
 
-**From "keep" to "share":** late fees. First build a one-page written policy
-with three cases that qualify, and a list of past decisions. The AI then says
-which case fits and shows two similar past decisions. I still decide.
+**From "not yet" to "sign":** late fees. First I write a one-page policy with
+three cases that qualify, and keep a list of past decisions. Then the AI says
+which case fits and shows two similar decisions. I still decide, and the list is
+my record.
 
 ## Instructions for one task
 
