@@ -85,6 +85,40 @@ Progress also means finding out what was wrong with the last improvement.
   After publication, their returns were 58% lower.
   https://doi.org/10.1111/jofi.12365
 
+## An open question: why do strategies stop working?
+
+Nobody has a complete answer. Here are six different things that all look the
+same on a chart, a line that stops going up:
+
+| What happened | What you would expect to see |
+|---|---|
+| It never worked. We found it by trying many things. | Good on the old data, weak from the first day of new data |
+| Others learned it. | Fades after it becomes known |
+| The world changed, and an assumption behind it is gone. | Fades around some event, whether or not it was known |
+| Costs ate it. | Still fine before costs |
+| You stopped following it. | The rules did fine, your account did not |
+| Nothing. It is just unlucky. | Comes back, but you cannot know that yet |
+
+The last one is the hard part. Give a strategy a real edge, take the edge away,
+and see how soon a simple rule notices:
+
+    python failing.py
+
+| Stop when the last ... months lost money | Stops a healthy strategy within 10 years | Months until it notices a dead one |
+|---|---|---|
+| 12 | almost always | 8 |
+| 24 | 97% | 16 |
+| 36 | 88% | 24 |
+| 60 | 65% | 41 |
+
+Quick to notice means quick to panic. No setting fixes that. So the account
+alone will not tell you in time. It helps to write down, before you start, what
+has to stay true for the strategy to work, and to watch that instead.
+
+**Your turn.** Pick one strategy above. Write down one thing that has to stay
+true, how you would check it, and what you would do if it stopped being true.
+Then do the same for one line in your `AGENTS.md`. Instructions expire too.
+
 ## Questions
 
 1. Which step helped the most? Was it a better prediction, or something else?

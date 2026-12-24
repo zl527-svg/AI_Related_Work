@@ -60,6 +60,7 @@ in this data are just the previous close, so early results look a little too goo
 | `config.py` | The numbers behind the rules |
 | `rules.py` | The demo agent you start with |
 | `HISTORY.md`, `strategies.py`, `history.py` | Later strategies, what each one fixed, and how to test that |
+| `failing.py` | Why it is hard to tell a dead strategy from an unlucky one |
 | `market.py` | Prices, the account, and how orders are filled |
 | `decide.py`, `settle.py`, `practice.py` | The programs you run |
 | `tests/` | Checks that all of this still works after you change it |
