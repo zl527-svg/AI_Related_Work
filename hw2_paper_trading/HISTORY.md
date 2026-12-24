@@ -108,8 +108,8 @@ and see how soon a simple rule notices:
 |---|---|---|
 | 12 | almost always | 8 |
 | 24 | 97% | 16 |
-| 36 | 88% | 24 |
-| 60 | 65% | 41 |
+| 36 | 88% | 22 |
+| 60 | 65% | 42 |
 
 Quick to notice means quick to panic. No setting fixes that. So the account
 alone will not tell you in time. It helps to write down, before you start, what
