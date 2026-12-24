@@ -2,4 +2,4 @@
 
 Course assignments on machine learning.
 
-- [Homework 1: Repair a trading agent](hw1_trading_agent/)
+- [Homework 1: What should you tell the agent?](hw1_cafe_agent/)
