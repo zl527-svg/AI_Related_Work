@@ -1,0 +1,4 @@
+prices/
+prices_practice/
+__pycache__/
+.pytest_cache/
